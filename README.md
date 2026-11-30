@@ -1,15 +1,8 @@
-# BMIS 235 · HTML-3 · Links + CSS: Your Own Site
+# HTML-4: YOUR SITE NAME
+**By:** Nathaniel Horsman 
+**Live site:** https://horsmancode.github.io/bmis235-html-4/index.html
 
-**Name:** YOUR NAME
-**GU username:** YOUR-GU-USERNAME
+## My path
+Path 1 · By hand, and why I picked it.
+I picked path one because I want to increase my skills without the use of AI so I have a deeper understanding when I do have the ability to use AI. Understanding the why behind what you are doing is very important and with AI it is more crucial than ever. Once I have built my skills with the use of AI my idea will become more advanced. It also is useless to use AI if you have no understanding of how to fix problems when they occur because If give the wrong answer you are out of luck
 
-My live page: https://YOUR-GITHUB-USERNAME.github.io/bmis235-html-3/
-
-Instructions: https://gu-27.github.io/html-module/html-3.html
-
-## What's in this folder
-
-- `index.html` — your home page (keep this name)
-- `page1.html`, `page2.html`, `page3.html` — rename these to your own page names
-- `styles.css` — your brand: one file that styles every page linked to it
-- `img/` — your menu images (replace these with the ones you make in Excel)
