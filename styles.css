@@ -78,10 +78,24 @@ footer {
 /* CONTACT */
 .blk-contact {
     text-align: center;
-    background-color: white;
+    background-color: black;
     border-radius: 12px;
     padding: 30px 20px;
     margin: 30px auto;
     max-width: 600px;
 }
 .blk-contact a { color: black; font-weight: bold; }   /* your brand color */
+/* TABLE */
+.blk-table {
+    border-collapse: collapse;   /* removes the double lines */
+    margin: 500px auto;
+    width: 700%;
+    max-width: 100px;
+}
+.blk-table th {
+    background-color: Black;   /* your brand color */
+    color: white;
+    text-align: left;
+}
+.blk-table th, .blk-table td { padding: 30px 24px; border-bottom: 10px solid white; }
+.blk-table tr:nth-child(even) td { background-color: #f2f2f2; }  /* stripes */
