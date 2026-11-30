@@ -74,3 +74,14 @@ footer {
 }
 .blk-faq summary { font-weight: bold; cursor: pointer; }
 .blk-faq p { margin: 10px 0 0 0; }
+
+/* CONTACT */
+.blk-contact {
+    text-align: center;
+    background-color: white;
+    border-radius: 12px;
+    padding: 30px 20px;
+    margin: 30px auto;
+    max-width: 600px;
+}
+.blk-contact a { color: white; font-weight: bold; }   /* your brand color */
